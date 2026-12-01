@@ -4,7 +4,7 @@ This repository accompanies the paper:
 
 > **Matched-null testing of word embedding geometry**
 > Daniel Quigley
-> [arXiv link](https://arxiv.org/abs/XXXX.XXXXX)
+> [arXiv link](https://arxiv.org/abs/2611.40144)
 
 ## Overview
 
@@ -68,13 +68,13 @@ Training on several threads varies from run to run. On another machine, statisti
 
 ## Citation
 ```bibtex
-@misc{quigley2026matchednulltestingword,
+@misc{quigley2026matchednulltestingwordembedding,
       title={Matched-null testing of word embedding geometry}, 
       author={Daniel Quigley},
       year={2026},
-      eprint={XXXX.XXXXX},
+      eprint={2611.40144},
       archivePrefix={arXiv},
       primaryClass={cs.CL},
-      url={https://arxiv.org/abs/XXXX.XXXXX}, 
+      url={https://arxiv.org/abs/2611.40144}, 
 }
 ```
